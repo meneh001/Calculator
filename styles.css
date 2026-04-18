@@ -1,0 +1,83 @@
+#calculator a{  
+    font-size: 28px;
+    text-decoration: none;
+}
+#calculator a:hover{
+    color: blue;
+}
+#calculator a:active{
+    color: red;
+}
+#fn{
+    font-size: 22px;
+    font-weight: 700px;
+}
+#firstNumber{
+    font-weight: 400px;
+    font-size: 22px;
+    width: 225px;
+    height: 50px;
+}
+#secondNumber{
+    font-weight: 400px;
+    font-size: 22px;
+    width: 225px;
+    height: 50px;
+}
+#sn{
+    font-size: 22px;
+    font-weight: 700px;
+}
+*{
+    text-align: center;
+}
+#submit{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 40px;
+    padding: 10px;
+    border-radius: 60px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #00e5ff;
+    transition: background 0.4s ease;
+}
+#submit:active{
+    background-color: blue;
+}
+#result{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700px;
+    margin-top: 15px;
+    color: green;
+}
+.box{
+    background-color: solid white;
+    overflow: hidden;
+    box-shadow: 5px 7px 6px rgba(22, 30, 55, 1);
+    border-left: solid rgba(22, 30, 55, 1);
+    border-top:solid rgba(22, 30, 55, 1); ;
+    padding: 30px;
+    border-radius: 15px;
+    width: 50%;
+    margin: 100px auto;
+    text-align: center;
+}
+
+#calculator h1{
+    margin-bottom: 20px;
+    color: #333;
+}
+#calculator input{
+    border-radius: 8px;
+    margin: 10px 0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+#calculator img{
+    position: absolute;
+    border-radius: 70px;
+    z-index: -1;
+
+}
